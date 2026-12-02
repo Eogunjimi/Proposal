@@ -1,9 +1,9 @@
 {
-  "name": "powergrowthz-access-energy-proposal",
+  "name": "powergrowthz-amx-technology-proposal",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "One-page proposal website by POWERGROWTHZ AGENCY for Access Energy",
+  "description": "One-page proposal website by POWERGROWTHZ AGENCY for AMX Technology",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
