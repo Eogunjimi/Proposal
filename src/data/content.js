@@ -7,18 +7,18 @@
 export const site = {
   agency: 'POWERGROWTHZ AGENCY',
   agencyShort: 'POWERGROWTHZ',
-  client: 'Access Energy',
+  client: 'AMX Technology',
   year: new Date().getFullYear(),
 };
 
 // ── Hero ────────────────────────────────────────────────────────
 export const hero = {
-  eyebrow: 'Prepared exclusively for Access Energy · by POWERGROWTHZ AGENCY',
+  eyebrow: 'Prepared exclusively for AMX Technology · by POWERGROWTHZ AGENCY',
   title: {
     line1: 'Ultimate Solar & Electrical',
     line2: 'Engineering Website', // wrapped in volt corner-brackets on desktop
     forText: 'for',
-    client: 'Access Energy.',
+    client: 'AMX Technology.',
   },
   // icon = emoji shown in the box, bold = the highlighted keyword
   bullets: [
@@ -34,8 +34,8 @@ export const hero = {
   cta: { label: 'See the winning formula', href: '#formula' },
   // ── The laptop: a working mini-browser ──
   preview: {
-    url: 'accessenergy.com',      // default address-bar value → loads the local demo site
-    demoPath: '/access-site/',    // demo one-pager (public/access-site/index.html), edit freely
+    url: 'https://amx-tau.vercel.app/',      // default address-bar value
+    demoPath: 'https://amx-tau.vercel.app/', // live AMX Technology site shown in the laptop
   },
 };
 
@@ -116,8 +116,8 @@ export const traffic = {
       title: 'This could be you',
       sub: 'What homeowners & business owners see when they search',
       query: 'solar installer near me',
-      resultTitle: 'Access Energy — Solar, CCTV & Electrical Services | Lagos',
-      resultUrl: 'accessenergy.com',
+      resultTitle: 'AMX Technology — Solar, CCTV & Electrical Services | Lagos',
+      resultUrl: 'amx-tau.vercel.app',
       rating: '4.9',
       reviews: '87',
       snippet: 'Serving Lekki, Ikoyi, Victoria Island, Ikeja + 8 more areas. Free site assessment & quote — response within 60 seconds.',
@@ -231,5 +231,5 @@ export const finalCta = {
   line3: 'OTHER ELECTRICAL SERVICES.',
   body: 'Traffic brings them in. Trust makes them believe. Conversion puts them on your calendar. That’s the whole formula — and it’s all in this build.',
   cta: 'Approve the proposal',
-  note: 'POWERGROWTHZ AGENCY × Access Energy',
+  note: 'POWERGROWTHZ AGENCY × AMX Technology',
 };
